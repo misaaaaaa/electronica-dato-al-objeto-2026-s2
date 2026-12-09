@@ -22,3 +22,7 @@
 	path = bitacoras/micaelaabrilhs
 	url = https://github.com/micaelaabrilhs/bit-cora-Electr-nica-Digital.git
 	branch = main
+[submodule "bitacoras/roxannamartineztud"]
+	path = bitacoras/roxannamartineztud
+	url = https://github.com/roxannamartineztud/Bitacora-electronica-complementario-2026.git
+	branch = main
